@@ -22,10 +22,7 @@ function App() {
           <Route path="/about">
             <About />
           </Route>
-
-          <Route path="/home">
             <Text heading="Enter Text to analyze" text={text} setText={setText} />
-          </Route>
 
           <Route path="/contact">
             <Contact />
