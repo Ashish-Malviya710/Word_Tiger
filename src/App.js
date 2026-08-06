@@ -19,11 +19,12 @@ function App() {
 
       <div className="text">
         <Switch>
+          <Route exact path="/">
+            <Text heading="Enter Text to analyze" text={text} setText={setText} />
+          </Route>
           <Route path="/about">
             <About />
           </Route>
-            <Text heading="Enter Text to analyze" text={text} setText={setText} />
-
           <Route path="/contact">
             <Contact />
           </Route>

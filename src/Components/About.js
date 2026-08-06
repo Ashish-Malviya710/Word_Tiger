@@ -25,7 +25,7 @@ function About() {
             >
               <h3>Our mission</h3>
               <p>
-                Text Utils helps students, developers, and writers quickly format and process text—no sign-up, no clutter.
+                Word_Tiger helps students, developers, and writers quickly format and process text—no sign-up, no clutter.
                 Everything runs in your browser for speed and privacy.
               </p>
             </div>
@@ -111,7 +111,7 @@ function About() {
           <div style={{ marginTop: "1rem", color: "#9ca3af", fontSize: "0.95rem" }}>
             <h3>हिंदी में</h3>
             <p>
-              Text Utils आपके टेक्स्ट को जल्दी से साफ, बदलने और विश्लेषण करने के लिए सरल टूल देता है।
+              Word_Tiger आपके टेक्स्ट को जल्दी से साफ, बदलने और विश्लेषण करने के लिए सरल टूल देता है।
               सब कुछ आपके ब्राउज़र में चलता है—तेज़ और निजी।
             </p>
           </div>

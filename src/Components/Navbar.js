@@ -8,9 +8,10 @@ export default function Navbar(props) {
   const [replacementWord, setReplacementWord] = useState("");
 
   const replaceWord = () => {
-    if (!wordToReplace) return;
+    if (!wordToReplace || !props.text) return;
 
-    const regex = new RegExp(wordToReplace, "gi");
+    const escaped = wordToReplace.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = new RegExp(escaped, "gi");
     const newText = props.text.replace(regex, replacementWord);
 
     props.setText(newText);
@@ -20,24 +21,27 @@ export default function Navbar(props) {
     <nav className="navbar navbar-expand-lg bg-body-tertiary">
       <div className="container-fluid">
 
-        <a className="navbar-brand" href="/">
+        <Link className="navbar-brand" to="/">
           {props.title}
-        </a>
-        <img  className = "tiger" src={downloadImg}></img>
+        </Link>
+        <img className="tiger" src={downloadImg} alt="Word Tiger Logo" />
 
         <ul className="navbar-nav me-auto">
           <li className="nav-item">
-            <Link className="nav-link" to="/home">Home</Link>
+            <Link className="nav-link" to="/">Home</Link>
           </li>
           <li className="nav-item">
             <Link className="nav-link" to="/about">About</Link>
+          </li>
+          <li className="nav-item">
+            <Link className="nav-link" to="/contact">Contact</Link>
           </li>
         </ul>
 
         <form className="d-flex" onSubmit={(e) => e.preventDefault()}>
           <input
             className="form-control me-1"
-            placeholder="word to replace"
+            placeholder="Word to replace"
             value={wordToReplace}
             onChange={(e) => setWordToReplace(e.target.value)}
           />
